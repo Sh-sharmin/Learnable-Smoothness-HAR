@@ -1,0 +1,15 @@
+setting,images,empty_primary,empty_gradcam,empty_signed,act_active,act_negative,gradcam_positive,backbone
+baseline,750,0.0,0.0,0.0,0.5048,0.4929,0.5628,ConvNeXt-Tiny
+fixed_smooth,750,0.0,0.0,0.0,0.4962,0.4984,0.4342,ConvNeXt-Tiny
+fixed_start,750,0.0,0.0,0.0,0.5042,0.4936,0.5647,ConvNeXt-Tiny
+learnable,750,0.0,0.0,0.0,0.5022,0.4957,0.5568,ConvNeXt-Tiny
+baseline,750,0.036,0.036,0.0,0.473,0.0,0.4134,DenseNet121
+fixed_smooth,750,0.4907,0.4907,0.0,0.9994,0.0,0.4678,DenseNet121
+fixed_start,750,0.2227,0.2227,0.0,0.7974,0.0,0.4879,DenseNet121
+learnable,750,0.1413,0.1413,0.0,0.8004,0.0,0.5595,DenseNet121
+learnable_hi,750,0.0547,0.0547,0.0,0.7695,0.0,0.5107,DenseNet121
+baseline,750,0.0,0.0,0.0,0.0712,0.0,0.446,ResNet50
+fixed_smooth,750,0.004,0.004,0.0,0.9191,0.0,0.4762,ResNet50
+fixed_start,750,0.0,0.0,0.0,0.087,0.0,0.3967,ResNet50
+learnable,750,0.0,0.0,0.0,0.1109,0.0,0.392,ResNet50
+learnable_hi,750,0.0,0.0,0.0,0.0712,0.0,0.474,ResNet50

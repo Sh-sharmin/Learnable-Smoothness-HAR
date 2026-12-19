@@ -1,0 +1,7 @@
+backbone,method,metric,share_beating_random_mean,seeds_above_60pct,informative
+ResNet50,gradcam,deletion,0.30533333333333335,0/5,False
+ResNet50,gradcam,insertion,0.9373333333333334,5/5,True
+DenseNet121,gradcam,deletion,0.38768922742358225,0/5,False
+DenseNet121,gradcam,insertion,0.9145610099538566,5/5,True
+ConvNeXt-Tiny,layercam,deletion,0.376,0/5,False
+ConvNeXt-Tiny,layercam,insertion,0.6826666666666668,5/5,True

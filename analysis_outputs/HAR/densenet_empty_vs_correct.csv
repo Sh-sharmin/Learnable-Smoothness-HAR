@@ -1,0 +1,11 @@
+setting,gradcam_invalid,images,accuracy,mean_confidence
+baseline,0,723,0.791,0.836
+baseline,1,27,0.963,0.942
+fixed_smooth,0,382,0.581,0.522
+fixed_smooth,1,368,0.484,0.453
+fixed_start,0,583,0.77,0.812
+fixed_start,1,167,0.904,0.923
+learnable,0,644,0.798,0.83
+learnable,1,106,0.925,0.911
+learnable_hi,0,709,0.803,0.832
+learnable_hi,1,41,0.927,0.944

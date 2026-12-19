@@ -1,0 +1,15 @@
+backbone,setting,primary_stab_S0,primary_stab_S1,primary_stab_S2
+ConvNeXt-Tiny,baseline,0.8419,0.8419,0.8419
+ConvNeXt-Tiny,fixed_smooth,0.9204,0.9204,0.9204
+ConvNeXt-Tiny,fixed_start,0.8428,0.8428,0.8428
+ConvNeXt-Tiny,learnable,0.8338,0.8338,0.8338
+DenseNet121,baseline,0.8116,0.8066,0.8054
+DenseNet121,fixed_smooth,0.8748,0.8665,0.8951
+DenseNet121,fixed_start,0.8521,0.8204,0.8315
+DenseNet121,learnable,0.8575,0.8399,0.8438
+DenseNet121,learnable_hi,0.8426,0.8352,0.8367
+ResNet50,baseline,0.7355,0.7355,0.7352
+ResNet50,fixed_smooth,0.8297,0.8296,0.8296
+ResNet50,fixed_start,0.7122,0.7122,0.7122
+ResNet50,learnable,0.7276,0.7276,0.7276
+ResNet50,learnable_hi,0.7413,0.7413,0.7413

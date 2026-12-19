@@ -1,0 +1,142 @@
+family,backbone,contrast,metric,diff_har,p_holm_har,diff_s40,p_holm_s40,replicates,both_holm,any_holm
+primary: learnable - baseline,ResNet50,learnable - baseline,Accuracy,0.0051364365971107,1.0,0.0022053506869125,1.0,False,False,False
+primary: learnable - baseline,ResNet50,learnable - baseline,Macro-F1,0.0049733339302852,1.0,0.0014393507407596,1.0,False,False,False
+primary: learnable - baseline,ResNet50,learnable - baseline,ECE,0.00488964174762,1.0,-0.0011791987380986,1.0,False,False,False
+primary: learnable - baseline,ResNet50,learnable - baseline,Deletion AUC,0.0718273020004989,1.0,0.0439909013684487,1.0,False,False,False
+primary: learnable - baseline,ResNet50,learnable - baseline,Insertion AUC,-0.0508185886157871,1.0,-0.0344713930509783,0.9715792681780984,True,False,False
+primary: learnable - baseline,ResNet50,learnable - baseline,Stability (S1),-0.0078778509609348,1.0,-0.0155331735813333,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,Accuracy,0.0050294275013375,1.0,0.000939985538684,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,Macro-F1,0.0048439611839565,1.0,0.0007951263977697,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,ECE,0.0022647345939889,1.0,-0.0020748454344742,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,Deletion AUC,0.0060480173497992,1.0,0.0009355413793254,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,Insertion AUC,-0.0269092093150393,1.0,-0.0017479634744286,1.0,False,False,False
+primary: learnable - baseline,DenseNet121,learnable - baseline,Stability (S1),0.0332869978495988,0.1848345763893839,0.0143923075566549,0.2748363935826016,True,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Accuracy,-0.0004280363830925,1.0,7.230657989880651e-05,1.0,False,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Macro-F1,-0.0007646173790816,1.0,-0.0001109429455697,1.0,False,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,ECE,-0.0023110156935635,1.0,0.0001870092360096,1.0,False,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Deletion AUC,-0.0307299773470848,1.0,-0.00142900397158,1.0,False,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Insertion AUC,0.024090067530369,1.0,-0.0026374178283527,1.0,False,False,False
+primary: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Stability (S1),-0.0081656403041507,1.0,0.0055478204625124,0.3090625639559072,False,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,Accuracy,0.0022471910112359,1.0,0.0041214750542299,1.0,True,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,Macro-F1,0.0023229256061075,1.0,0.0043243701501503,1.0,True,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,ECE,-0.0019453106221826,1.0,0.0002459875452759,1.0,False,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,Deletion AUC,-0.006223058375658,1.0,0.0165075097823128,1.0,False,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,Insertion AUC,-0.0079258799401344,1.0,-0.0154771009118624,1.0,False,False,False
+learnable - fixed_start,ResNet50,learnable - fixed_start,Stability (S1),0.0153816088475703,1.0,-0.0082304779873326,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,Accuracy,0.0054574638844301,1.0,0.0026753434562545,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,Macro-F1,0.0052622202284306,1.0,0.0033438397523713,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,ECE,0.0045863068824531,1.0,-0.0005392620823496,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,Deletion AUC,0.0155095317146252,1.0,-0.0016626603004967,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,Insertion AUC,-0.0065896857063849,1.0,-0.0015937107666807,1.0,False,False,False
+learnable - fixed_start,DenseNet121,learnable - fixed_start,Stability (S1),0.0195226783227726,1.0,-0.0029018952472332,1.0,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,Accuracy,0.0005350454788657,1.0,0.0060737527114967,0.6786170488579961,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,Macro-F1,0.000291690686288,1.0,0.0057612803526018,0.8012716350879487,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,ECE,0.0009203531864558,1.0,-0.0028570916037669,1.0,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,Deletion AUC,-0.0180662927917127,1.0,0.0243771944128979,1.0,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,Insertion AUC,0.0229062729705435,1.0,0.0084747458581112,1.0,False,False,False
+learnable - fixed_start,ConvNeXt-Tiny,learnable - fixed_start,Stability (S1),-0.0090416823986062,0.1965310657585471,0.0012040500252763,1.0,False,False,False
+fixed_start - baseline,ResNet50,fixed_start - baseline,Accuracy,0.0028892455858748,1.0,-0.0019161243673174,1.0,False,False,False
+fixed_start - baseline,ResNet50,fixed_start - baseline,Macro-F1,0.0026504083241777,1.0,-0.0028850194093906,1.0,False,False,False
+fixed_start - baseline,ResNet50,fixed_start - baseline,ECE,0.0068349523698026,1.0,-0.0014251862833746,1.0,False,False,False
+fixed_start - baseline,ResNet50,fixed_start - baseline,Deletion AUC,0.078050360376157,1.0,0.0274833915861359,0.0222238360434841,True,False,True
+fixed_start - baseline,ResNet50,fixed_start - baseline,Insertion AUC,-0.0428927086756526,1.0,-0.0189942921391159,0.558700794935642,False,False,False
+fixed_start - baseline,ResNet50,fixed_start - baseline,Stability (S1),-0.0232594598085052,0.6148142685497623,-0.0073026955940007,1.0,True,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,Accuracy,-0.0004280363830925,1.0,-0.0017353579175705,1.0,False,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,Macro-F1,-0.0004182590444741,1.0,-0.0025487133546015,1.0,False,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,ECE,-0.0023215722884641,1.0,-0.0015355833521246,1.0,False,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,Deletion AUC,-0.0094615143648259,1.0,0.0025982016798222,1.0,False,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,Insertion AUC,-0.0203195236086544,1.0,-0.0001542527077478,1.0,False,False,False
+fixed_start - baseline,DenseNet121,fixed_start - baseline,Stability (S1),0.0137643195268262,1.0,0.0172942028038882,0.558700794935642,True,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,Accuracy,-0.0009630818619583,1.0,-0.0060014461315979,0.6630686401080665,False,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,Macro-F1,-0.0010563080653696,1.0,-0.0058722232981715,0.7360735236406788,False,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,ECE,-0.0032313688800193,1.0,0.0030441008397766,1.0,False,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,Deletion AUC,-0.0126636845553721,1.0,-0.0258061983844779,1.0,False,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,Insertion AUC,0.0011837945598254,1.0,-0.0111121636864639,1.0,False,False,False
+fixed_start - baseline,ConvNeXt-Tiny,fixed_start - baseline,Stability (S1),0.0008760420944554,1.0,0.0043437704372361,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,Accuracy,-0.0006420545746388,1.0,-0.005169920462762,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,Macro-F1,-0.0005314428302928,1.0,-0.0061108861897429,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,ECE,-0.0046865360503403,1.0,-0.0007338832764847,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,Deletion AUC,0.0160488731917596,1.0,-0.0247872609822058,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,Insertion AUC,0.0206972038653434,1.0,0.0319903350887832,1.0,False,False,False
+fixed_smooth - baseline,ResNet50,fixed_smooth - baseline,Stability (S1),0.0941362327653654,0.0006725183595159,0.0883792553725383,0.0176465340777926,True,True,True
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,Accuracy,-0.2908507223113964,1.3984164346919368e-05,-0.4924801156905278,1.211774133140296e-07,True,True,True
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,Macro-F1,-0.2944020010932184,1.99511945279005e-05,-0.4971921294574743,3.662950764958733e-08,True,True,True
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,ECE,-0.0041508454117882,1.0,-0.0021153190771867,1.0,False,False,False
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,Deletion AUC,-0.1403994601815861,0.0441178194526209,-0.0356010812855423,0.0176465340777926,True,True,True
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,Insertion AUC,-0.2190875089012121,0.0035004243594925,-0.4403111247712076,3.135026517066053e-06,True,True,True
+fixed_smooth - baseline,DenseNet121,fixed_smooth - baseline,Stability (S1),0.0598433162227875,0.0553605265153703,-0.0144450042767775,0.6182413380235248,False,False,False
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,Accuracy,-0.0085607276618512,0.0944619450046724,-0.0332971800433839,0.0004465193939328,True,False,True
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,Macro-F1,-0.0083951004407615,0.0963977958744848,-0.0353437149071685,0.0004599006056246,True,False,True
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,ECE,-0.0321131996862259,0.0069223104822443,-0.0096496041519372,0.0113519171807295,True,True,True
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,Deletion AUC,-0.2998504119780022,0.0033804984734055,-0.1092609782359016,0.000555242487311,True,True,True
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,Insertion AUC,0.177703140815716,0.0033804984734055,-0.0455462091863422,0.000994332754405,False,False,True
+fixed_smooth - baseline,ConvNeXt-Tiny,fixed_smooth - baseline,Stability (S1),0.0784219676820418,0.0033804984734055,0.0412645454177115,0.0008243094062378,True,True,True
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,Accuracy,0.001605136436597,1.0,0.0011207519884309,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,Macro-F1,0.0017735299570444,1.0,0.000291770767023,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,ECE,-0.0050475739696053,1.0,-0.0029825241108972,1.0,True,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,Deletion AUC,-0.0391210838641893,1.0,0.0182371542390153,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,Insertion AUC,0.0211686190775469,1.0,-0.0233872064098208,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - baseline,Stability (S1),0.0057706935922767,1.0,-0.0101410349046529,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,Accuracy,0.0003210272873194,1.0,0.0041576283441792,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,Macro-F1,-0.0001568689656316,1.0,0.0034243152801787,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,ECE,0.0031776432288783,1.0,-0.0033113141496351,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,Deletion AUC,-0.0057194450344807,1.0,-0.001807118361014,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,Insertion AUC,-0.0125564410244295,1.0,-0.0044383210243454,0.6520003265890552,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - baseline,Stability (S1),0.0285635873419365,0.4401062515425521,0.0077398329708977,0.1225221237275249,True,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,Accuracy,-0.0035313001605136,1.0,-0.0010845986984815,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,Macro-F1,-0.0031998039732408,1.0,-0.0011475799737366,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,ECE,-0.0099372157172253,1.0,-0.0018033253727985,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,Deletion AUC,-0.1109483858646882,1.0,-0.0257537471294334,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,Insertion AUC,0.071987207693334,1.0,0.0110841866411574,1.0,False,False,False
+learnable_hi vs baseline / learnable,ResNet50,learnable_hi - learnable,Stability (S1),0.0136485445532116,1.0,0.0053921386766804,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,Accuracy,-0.0047084002140181,1.0,0.0032176428054952,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,Macro-F1,-0.0050008301495882,1.0,0.0026291888824089,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,ECE,0.0009129086348894,1.0,-0.0012364687151608,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,Deletion AUC,-0.0117674623842799,1.0,-0.0027426597403395,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,Insertion AUC,0.0143527682906098,1.0,-0.0026903575499168,1.0,False,False,False
+learnable_hi vs baseline / learnable,DenseNet121,learnable_hi - learnable,Stability (S1),-0.0047234105076622,1.0,-0.0066524745857572,1.0,False,False,False
+last epoch: learnable - baseline,ResNet50,learnable - baseline,Accuracy (last epoch),-0.0007490636704119,1.0,0.0023861171366594,0.8399070799864781,False,False,False
+last epoch: learnable - baseline,ResNet50,learnable - baseline,Macro-F1 (last epoch),-0.0007113161078805,1.0,0.0025290404850136,0.9266581634615212,False,False,False
+last epoch: learnable - baseline,ResNet50,learnable - baseline,ECE (last epoch),0.0020503654781033,0.8677690921439072,0.0021145865943387,0.7941813884745721,True,False,False
+last epoch: learnable - baseline,DenseNet121,learnable - baseline,Accuracy (last epoch),0.0042803638309256,1.0,0.0027114967462038,1.0,False,False,False
+last epoch: learnable - baseline,DenseNet121,learnable - baseline,Macro-F1 (last epoch),0.0041802683935018,1.0,0.0024241401891119,1.0,False,False,False
+last epoch: learnable - baseline,DenseNet121,learnable - baseline,ECE (last epoch),0.0029400088048478,1.0,-0.0012708933025986,1.0,False,False,False
+last epoch: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Accuracy (last epoch),0.0014981273408239,1.0,0.0008676789587852,1.0,False,False,False
+last epoch: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,Macro-F1 (last epoch),0.0012556992357043,1.0,0.0004906583079268,1.0,False,False,False
+last epoch: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,ECE (last epoch),-0.0025228298383322,1.0,0.0008714618553243,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam del,0.0718273020004989,1.0,0.0439909013684487,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam ins,-0.0508185886157871,1.0,-0.0344713930509783,1.0,True,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam stab S1,-0.0078778509609348,1.0,-0.0155331735813333,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam del,0.0060480173497992,1.0,0.0009355413793254,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam ins,-0.0269092093150393,1.0,-0.0017479634744286,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam stab S1,0.0332869978495988,0.3183262148928278,0.0143923075566549,0.4275232789062692,True,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam del,-0.0373258155299156,1.0,0.0015320287541529,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam ins,0.0220007594881773,1.0,-0.0039207014804997,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam stab S1,-0.0056892072758242,1.0,0.0041479765048454,0.8766640075993005,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam_signed del,0.0892723729976433,1.0,0.0533559347176053,1.0,True,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam_signed ins,-0.091509051954527,1.0,-0.0479322225269951,1.0,True,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcam_signed stab S1,0.0121505035815372,1.0,-0.0041253941362872,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam_signed del,0.0135647723176186,1.0,-0.0078361748550584,0.3421762094471126,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam_signed ins,-0.0047471179942775,1.0,-0.0051165417278227,0.0916032266828972,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcam_signed stab S1,0.0170737962728408,0.2592050095067394,0.0066015564345552,0.0168220862296393,True,False,True
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam_signed del,-0.0308583793314057,1.0,0.0029748606891473,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam_signed ins,0.0245162654988196,1.0,-0.0051122329576857,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcam_signed stab S1,0.0001978790061845,1.0,0.0027292676144014,0.2176319792201986,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcampp del,-0.0036628946381427,1.0,0.0056493533498285,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcampp ins,0.0083194966939938,1.0,-0.0013683204276141,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,gradcampp stab S1,0.0065372009929375,1.0,0.0012861355194405,1.0,True,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcampp del,0.0214466317091282,0.2360766164539058,-0.0004597178940023,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcampp ins,-0.0150667504570233,0.0375000514992019,-0.0111873082864404,0.0075758334960476,True,True,True
+other methods: learnable - baseline,DenseNet121,learnable - baseline,gradcampp stab S1,0.0083277549869948,0.0167599462949273,0.0020586466241447,0.0003025732263431,True,True,True
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcampp del,-0.0332434838848673,1.0,0.0001894626775063,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcampp ins,0.0309905551067767,1.0,-0.0038393919981157,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,gradcampp stab S1,-0.0050438405034593,1.0,0.0049877933352044,0.8545468875479195,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,layercam del,-0.0026843599241285,1.0,0.0056577279156994,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,layercam ins,0.0077256436644703,1.0,-0.0013628329611674,1.0,False,False,False
+other methods: learnable - baseline,ResNet50,learnable - baseline,layercam stab S1,0.0085744104165851,1.0,0.0017834728057108,0.8545468875479195,True,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,layercam del,0.0089278560156468,1.0,-0.0010184902076723,1.0,False,False,False
+other methods: learnable - baseline,DenseNet121,learnable - baseline,layercam ins,-0.0024891992022904,1.0,-0.0108960160308337,0.0022831970302513,False,False,True
+other methods: learnable - baseline,DenseNet121,learnable - baseline,layercam stab S1,0.006759365373251,0.0158722994049436,0.0020215500396737,0.0003260346706877,True,True,True
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,layercam del,-0.0307299773470848,1.0,-0.00142900397158,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,layercam ins,0.024090067530369,1.0,-0.0026374178283527,1.0,False,False,False
+other methods: learnable - baseline,ConvNeXt-Tiny,learnable - baseline,layercam stab S1,-0.0081656403041507,1.0,0.0055478204625124,0.4908640721652644,False,False,False
